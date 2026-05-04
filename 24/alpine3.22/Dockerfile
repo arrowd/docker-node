@@ -28,8 +28,8 @@ RUN addgroup -g 1000 node \
   else \
     echo "Building from source" \
     # backup build
+    && apk add libatomic \
     && apk add --no-cache --virtual .build-deps-full \
-        binutils-gold \
         g++ \
         gcc \
         gnupg \
